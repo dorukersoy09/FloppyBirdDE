@@ -108,8 +108,13 @@ This project helped me gain experience with:
 
 ## Screenshots
 
-Add screenshots or gameplay GIFs here.
+<img width="398" height="737" alt="Screenshot 2026-07-24 at 12 16 06" src="https://github.com/user-attachments/assets/fce68bf2-592a-4cfe-b2d0-d2204c7f8dda" />
+<img width="371" height="737" alt="Screenshot 2026-07-24 at 12 14 35" src="https://github.com/user-attachments/assets/d8b5b7f3-ef42-4ebe-abcf-43b7e60aad10" />
+
 
 ## License
 
-This project is intended for educational and portfolio purposes.
+Copyright © 2026 Doruk Ersoy. All rights reserved.
+
+This project is the intellectual property of Doruk Ersoy and is provided for portfolio and educational purposes only. No part of this project may be copied, modified, distributed, or used commercially without prior written permission from the author.
+
